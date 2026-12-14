@@ -14,7 +14,7 @@ def process_file(event, context):
     # Leer contenido (solo si es un archivo de texto)
     if file_name.endswith('.txt'):
         content = blob.download_as_text()
-        print(f"File content: {content}")
+        print(f"File content:  {content}")   
     
     return f"Processed {file_name} successfully!"
 from flask import Request
